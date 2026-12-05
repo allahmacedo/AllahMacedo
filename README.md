@@ -55,7 +55,7 @@
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/allahmacedo/AllahMacedo/output/github-contribution-grid-snake.svg" alt="Animação da grade de contribuições">
+  <img src="https://github.com/allahmacedo/AllahMacedo/raw/refs/heads/output/github-contribution-grid-snake.svg" alt="Animação da grade de contribuições">
 </p>
 
 ---
@@ -63,10 +63,9 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=allahmacedo&show_icons=true&theme=github_dark" alt="Estatísticas do GitHub">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allahmacedo&layout=compact&theme=github_dark" alt="Linguagens mais usadas">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=allahmacedo&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allahmacedo&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas">
 </p>
-
 ---
 
 ## 🤝 Connect With Me
